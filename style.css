@@ -14,19 +14,33 @@ nav a {
     text-decoration: none;
 }
 
-.gallery {
+.California {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
     padding: 20px;
 }
-
-.gallery img {
+.California img {
     width: 300px;
     height: auto;
     display:block;
     object-fit: cover;
+}
+
+.Jefferson-Wilderness {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+.Jefferson-Wilderness img {
+    width: 300px;
+    height: auto;
+    display:block;
+    object-fit: cover;
+
 }
 
 #darkModeBtn {
@@ -38,4 +52,12 @@ nav a {
 .dark-mode {
     background-color: #222;
     color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+.California {
+    margin-bottom: 50px;
 }
